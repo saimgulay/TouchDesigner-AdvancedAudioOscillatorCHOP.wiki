@@ -23,8 +23,6 @@ See also: [Audio Oscillator CHOP](https://derivative.ca/UserGuide/Audio_Oscillat
 - Info CHOP Channels  
 - Common CHOP Info Channels  
 - Common Operator Info Channels  
-- Repository & Usage
-- White-paper
 ---
 
 **Parameters – General Page**  
